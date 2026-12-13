@@ -1,0 +1,8 @@
+# Exact versions used in development. pyproject.toml lists the loose requirements.
+numpy==2.5.5
+opencv-python==5.1.0.95
+matplotlib==3.11.2
+PyYAML==6.0.4
+pytest==9.2.0
+ruff==0.17.7
+-e .

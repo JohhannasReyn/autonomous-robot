@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Webots per-user project state
+simulation/worlds/.*
+
+# Recorded footage stays local; only the folder notes are tracked
+datasets/*
+!datasets/README.md
+
+# Written by scripts/configure_webots.py; holds a path specific to each computer
+simulation/controllers/*/runtime.ini

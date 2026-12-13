@@ -1,0 +1,4 @@
+* text=auto
+*.wbt text eol=lf
+*.proto text eol=lf
+*.ps1 text eol=crlf

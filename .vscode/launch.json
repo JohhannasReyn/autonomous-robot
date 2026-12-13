@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug rover in Webots",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/simulation/controllers/rover/rover.py",
+      "console": "integratedTerminal",
+      "env": { "PYTHONPATH": "${env:WEBOTS_HOME}/lib/controller/python" }
+    },
+    {
+      "name": "View webcam",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/view_camera.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}
