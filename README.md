@@ -62,3 +62,7 @@ Open `simulation/worlds/target_search.wbt` in Webots and press play. See
 - [Open decisions](docs/open-decisions.md)
 - [Session 1: detecting a colored object](docs/sessions/session-1.md)
 - [Session 2: driving to it](docs/sessions/session-2.md)
+
+## License
+
+[MIT](LICENSE)
