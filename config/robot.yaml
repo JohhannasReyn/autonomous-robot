@@ -1,0 +1,11 @@
+drive:
+  left_motor: left wheel motor
+  right_motor: right wheel motor
+  max_speed: 10.0         # rad/s, must not exceed maxVelocity in Rover.proto
+  forward_speed: 5.0
+  turn_speed: 1.0
+  search_speed: 1.5
+
+navigation:
+  center_tolerance: 0.12  # fraction of half the frame width treated as "centered"
+  stop_area: 0.12         # stop once the target's box fills this fraction of the frame

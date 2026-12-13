@@ -1,0 +1,12 @@
+rgb:
+  device: camera          # name of the Webots camera device
+
+# The object the robot looks for.
+# OpenCV hue runs 0-179, saturation and value run 0-255.
+# Red wraps around hue 0, so it needs two ranges: 0-10 and 170-179.
+target:
+  name: green cube
+  hsv_ranges:
+    - lower: [45, 80, 40]
+      upper: [75, 255, 255]
+  min_area_px: 60         # ignore blobs smaller than this
