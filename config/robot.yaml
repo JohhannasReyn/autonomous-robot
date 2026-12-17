@@ -8,4 +8,4 @@ drive:
 
 navigation:
   center_tolerance: 0.12  # fraction of half the frame width treated as "centered"
-  stop_area: 0.12         # stop once the target's box fills this fraction of the frame
+  stop_area: 0.30         # stop once the target's box fills this fraction of the frame
