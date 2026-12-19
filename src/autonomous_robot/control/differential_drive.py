@@ -7,7 +7,7 @@ from autonomous_robot.navigation.visual_seek import Action
 
 def wheel_speeds(action: Action, config: DriveConfig) -> WheelSpeeds:
     """Return the wheel speeds that carry out an action.
- 
+
     The robot turns in place when its wheels spin in opposite directions.
     """
     if action == Action.STOP:

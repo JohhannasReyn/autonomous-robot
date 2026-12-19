@@ -2,8 +2,8 @@
 
 from dataclasses import dataclass
 
-import numpy as np
 import cv2
+import numpy as np
 
 from autonomous_robot.config import HsvRange, TargetConfig
 
@@ -53,7 +53,7 @@ def find_largest_object(mask: np.ndarray, min_area_px: int) -> Detection | None:
     detection = Detection(*cv2.boundingRect(max(contours, key=cv2.contourArea)))
     return detection if detection.area >= min_area_px else None
 
-    
+
 def draw_detection(image: np.ndarray, detection: Detection) -> np.ndarray:
     """Return a copy of the image with the box and its center drawn on it."""
     drawn = image.copy()
