@@ -20,8 +20,8 @@ def test_offset_is_signed_and_normalized(x, offset):
         (Detection(20, 100, 40, 40), Action.TURN_LEFT),
         (Detection(260, 100, 40, 40), Action.TURN_RIGHT),
         (Detection(140, 100, 40, 40), Action.FORWARD),
-        (Detection(100, 60, 120, 120), Action.STOP),
-        (Detection(0, 60, 120, 120), Action.STOP),
+        (Detection(70, 30, 180, 180), Action.STOP),
+        (Detection(0, 30, 180, 180), Action.STOP),
     ],
 )
 def test_decision_table(make_image, robot, detection, expected):
