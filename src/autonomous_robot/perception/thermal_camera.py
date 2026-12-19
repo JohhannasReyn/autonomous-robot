@@ -1,4 +1,4 @@
-"""Thermal frames. Module 4 builds on this file.
+"""Thermal frames. Sessions 4 and 5 build on this file.
 
 The measured temperatures are the data; a colorized picture is only a view of them.
 Detection and fusion read `celsius`. `colorize` is for people looking at a screen.
