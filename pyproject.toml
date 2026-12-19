@@ -13,6 +13,7 @@ dependencies = ["numpy", "opencv-python", "pyyaml"]
 
 [project.optional-dependencies]
 dev = ["matplotlib", "pytest", "ruff"]
+raw = ["rawpy"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
