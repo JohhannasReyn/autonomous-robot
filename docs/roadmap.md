@@ -1,5 +1,8 @@
 # Roadmap
 
+Sessions 3 to 5 go straight to perception: an RGB image pipeline, then Modules 4 and 5. Modules 2 and
+3 come afterwards. Module 3 is still required before the software drives real motors.
+
 | Module | Project | Main concepts |
 |---|---|---|
 | 1 | Visual target acquisition | OpenCV, image processing, motor control |

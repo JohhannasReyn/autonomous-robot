@@ -19,6 +19,14 @@ drive up to it and stop, while ignoring the red and blue ones.
 | Color detection | Session 1 |
 | Search, steering, approach and stop | Session 2 |
 
+**Sessions 3 to 5 cover the cameras themselves**, using simulated sensor data.
+
+| Part | State |
+|---|---|
+| RAW to color picture (RGB ISP) | Session 3 |
+| Thermal cleanup and temperatures | Session 4 |
+| RGB and thermal alignment and blending | Session 5 |
+
 Functions that are still to be written raise `NotImplementedError`. Their tests are skipped
 until then, and the rover keeps its motors stopped.
 
@@ -62,6 +70,10 @@ Open `simulation/worlds/target_search.wbt` in Webots and press play. See
 - [Open decisions](docs/open-decisions.md)
 - [Session 1: detecting a colored object](docs/sessions/session-1.md)
 - [Session 2: driving to it](docs/sessions/session-2.md)
+- [Session 3: from RAW to a picture](docs/sessions/session-3.md)
+- [Session 4: cleaning up a thermal image](docs/sessions/session-4.md)
+- [Session 5: combining RGB and thermal](docs/sessions/session-5.md)
+- [Exercises](docs/exercises.md)
 
 ## License
 
